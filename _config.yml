@@ -16,6 +16,9 @@
 # baseurl: "/academic-homepage" # the subpath of your site, e.g. /blog
 baseurl: ""
 
+# Google Analytics 4 measurement ID (e.g. G-XXXXXXXXXX). Leave empty ("") to disable tracking.
+ga_tracking_id: "G-8T5KKH1630"
+
 # Build settings
 markdown: kramdown
 plugins:
